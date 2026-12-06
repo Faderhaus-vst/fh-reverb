@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#8f7bff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Reverb: Klang breitet sich im Raum aus -->
+    <circle cx="80" cy="176" r="6" fill="#8f7bff"/>
+    <path d="M80 136 A40 40 0 0 1 120 176"/>
+    <path d="M80 100 A76 76 0 0 1 156 176" stroke-opacity="0.65"/>
+    <path d="M80 64 A112 112 0 0 1 192 176" stroke-opacity="0.35"/>
+  </g>
+</svg>
